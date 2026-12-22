@@ -1,0 +1,9 @@
+---
+label: "Navigate to the beginning of the page"
+href: /
+icon: mdi-action-home
+img-src: "/assets/img/passport-new.jpg"
+alt: avatar
+---
+
+# default icon: mdi-file-folder-open

@@ -1,0 +1,79 @@
+---
+layout: "template"
+---
+
+<!-- Third Section: Experience -->
+<section id="experience" class="section scrollspy">
+    <h3 class="page-title white-text teal">
+        {{ page.title }}
+    </h3>
+    <div class="container">
+        {% assign content_columns = page.content_columns | default: 1 %}
+        {% assign content_col_width = 12 | divided_by: content_columns %}
+        
+        {%- for item in page.items -%}
+        {%- assign remmainder = forloop.index | modulo: content_columns -%}
+        {%- if content_columns > 1 and remmainder == 1 -%}
+        <div class="row">
+        {%- endif -%}
+            <div class="col s12 m{{ content_col_width }} l{{ content_col_width }}">
+                <div class="card">
+                    <div class="card-content">
+                        <div class="row">
+                            {%- if content_columns > 1 -%}
+                            <div class="col s12 m4">
+                            {%- else -%}
+                            <div class="col s12 m2">
+                            {%- endif -%}
+                            
+                                <a href="{{ item.url | escape }}" target="_blank">
+                                    <img alt="{{ item.title | escape }}"
+                                    src="{{ item.logo }}" class="responsive-img center-block" />
+                                </a>
+                            </div><!-- col -->
+                            <!-- <div class="col s12 m10"> -->
+                            {%- if content_columns > 1 -%}
+                            <div class="col s12 m12">
+                            {%- else -%}
+                            <div class="col s10 m10">
+                            {%- endif -%}
+                                <p>
+                                    <span class="card-title">
+                                        <a href="{{ item.url}}" target="_blank"
+                                        class="teal-text hoverline">        
+                                            {{item.title}}
+                                        </a>
+                                    </span>
+                                </p>
+                            </div><!-- col -->
+                            
+                            {%- if content_columns > 1 -%}
+                                <div class="brown-text col s12 m12">
+                            {%- else -%}
+                                <div class="role brown-text text-darken-2">
+                            {%- endif -%}
+
+                                {{ item.label }}
+
+                            </div>
+                            
+                        </div><!-- row -->
+                        <div>
+                            {{ item.content | markdownify }}
+                        </div>
+                    </div><!-- col content -->
+                    <div class="card-action">
+                        <span>
+                            {{ item.period }} | {{ item.location }}
+                        </span>
+                    </div><!-- card-action -->
+                </div><!-- card -->
+            </div><!-- col -->
+        
+        {%- if content_columns > 2 and remmainder == 0 -%}
+        </div><!-- row -->
+        {%- endif -%}
+        
+        {%- endfor -%}
+    </div><!-- container -->
+</section>

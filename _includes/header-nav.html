@@ -1,0 +1,94 @@
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PGZH8HT"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe>
+  </noscript>
+  
+  <!-- Navigation Menu-->
+  <!-- Nav class 1 -->
+  <nav class="hide-on-small-only">
+    <ul class="side-nav fixed section table-of-contents">
+
+      {% assign _profile = site.data.profile %}
+      <li class="logo">
+        <a id="logo-container" aria-label="{{ _profile.label }}" href="{{ _profile.href }}"
+          class="brand-logo grey-blue-text">
+          <img src="{{ _profile.img-src }}" class="circle img-responsive profile-pic" alt="{{ _profile.alt }}">
+        </a>
+      </li>
+
+      {%- for item in site.data.menu.items %}
+        <li class="bold">
+          <a href="{{ item.link | relative_url }}" class="waves-effect waves-dark teal-text">
+            <i class="{{ item.icon }} small"></i>
+            <span>{{ item.text | escape }}</span>
+          </a>
+        </li>
+      {%- endfor -%}
+
+      {%- for _page in site.pages -%}
+        {%- assign pieces = _page.path | split: "/" -%}
+        {% assign extension = _page.path | split: "." | last %}
+        {% if pieces == 1 and extension == "md" or extension == "markdown" %}
+          <li class="bold">
+            <a aria-label="Navigate to the ...." href="{{ _page.url | relative_url }}" class="waves-effect waves-dark teal-text">
+              {%- assign icon_menu = _page.icon_menu | default: "mdi-file-folder-open" -%}
+              <i class="{{ icon_menu }} small"></i>
+              <span>
+                {{ _page.title | escape }}
+              </span>
+            </a>
+          </li>
+        {% endif %}
+      {%- endfor %}
+    </ul>
+  </nav>
+
+
+
+  <!-- Nav class 2 -->
+  <nav class="hide-on-large only trigger z-depth-1">
+    <a aria-label="Toggle visibility of the mobile navbar" href="#" data-activates="slide-out"
+      class="button-collapse"><i class="mdi-navigation-menu"></i></a>
+    <div class="name-title">
+      <a id="name" aria-label="Navigate to the beginning of the page" href="#" class="teal-text">Varad
+        Bhogayata</a><span class="black-text">Software Developer</span>
+    </div>
+  </nav>
+
+  <!-- Nav class 3 -->
+  <nav class="hide-on-large only">
+    <ul id="slide-out" class="side-nav">
+      <li class="bold">
+        <a aria-label="Navigate to the About section" href="#about" class="waves-effect waves-dark teal-text"><i
+            class="mdi-social-person small"></i><span>About</span></a>
+      </li>
+      <li class="bold">
+        <a aria-label="Navigate to the Experience section" href="#experience"
+          class="waves-effect waves-dark teal-text"><i
+            class="mdi-action-trending-up small"></i><span>Experience</span></a>
+      </li>
+      <li class="bold">
+        <a aria-label="Navigate to the Projects section" href="#projects" class="waves-effect waves-dark teal-text"><i
+            class="mdi-av-my-library-books small"></i><span>Projects</span></a>
+      </li>
+      <li class="bold">
+        <a aria-label="Navigate to the Skills section" href="#skills" class="waves-effect waves-dark teal-text"><i
+            class="mdi-action-assessment small"></i><span>Skills</span></a>
+      </li>
+
+      <li class="bold">
+        <a aria-label="Navigate to the Education section" href="#education" class="waves-effect waves-dark teal-text"><i
+            class="mdi-social-school small"></i><span>Education</span></a>
+      </li>
+      <li class="bold">
+        <a aria-label="Navigate to the Contact section" href="#contact" class="waves-effect waves-dark teal-text"><i
+            class="mdi-content-mail small"></i><span>Contact</span></a>
+      </li>
+      <li class="bold">
+        <a aria-label="Open Varad's Resume in a new tab"
+          href="https://drive.google.com/file/d/1B6MZ1z0-7NsefC3Lm_q-uhib28MTqpE9/view?usp=sharing" target="_blank"
+          class="waves-effect waves-dark teal-text"><i class="mdi-file-folder-open small"></i><span>Resume</span></a>
+      </li>
+    </ul>
+  </nav>
