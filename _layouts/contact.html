@@ -1,0 +1,20 @@
+---
+layout: template
+---
+
+<!-- Eight Section: Contact -->
+<section id="contact" class="section scrollspy full-height">
+    <h3 class="page-title white-text teal">{{ page.title }}</h3>
+    <div class="container">
+
+        {%- for item in page.items -%}
+        <p>
+            <a aria-label="{{ item.alt }}" href="{{ item.link }}" target="_blank" data-position="top" data-tooltip="{{ item.alt }}"
+            class="btn-floating btn-large waves-effect waves-light blue-grey tooltipped">
+                <i class="fa {{ item.icon }}"></i>
+            <a  href="{{ item.link }}" class="hoverline" aria-label="{{ item.alt }}">{{ item.text }}</a></a>
+        </p>
+        {%- endfor -%}
+    
+    </div>
+</section>

@@ -25,7 +25,6 @@ layout: "template"
                             {%- else -%}
                             <div class="col s12 m2">
                             {%- endif -%}
-                            
                                 <a href="{{ item.url | escape }}" target="_blank">
                                     <img alt="{{ item.title | escape }}"
                                     src="{{ item.logo }}" class="responsive-img center-block" />
@@ -70,7 +69,7 @@ layout: "template"
                 </div><!-- card -->
             </div><!-- col -->
         
-        {%- if content_columns > 2 and remmainder == 0 -%}
+        {%- if content_columns >= 2 and remmainder == 0 -%}
         </div><!-- row -->
         {%- endif -%}
         

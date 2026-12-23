@@ -1,6 +1,8 @@
 ---
 title: Menu
 items:
+    # Icons collection: https://html.nkdev.info/_con/css-icons.html
+    #                   https://planejamento.monitora.to.gov.br/materialize/css-icons.html
     -   text: Home
         link: /
         icon: mdi-action-home
@@ -28,6 +30,12 @@ items:
     -   text: Contact
         link: /contact
         icon: mdi-content-mail
+
+    -   text: Resume
+        link: https://busca-cv-lattes.cnpq.br/curriculo/5323391336547899
+        target: "_blank"
+        icon: mdi-action-description
+
 ---
 
 # default icon: mdi-file-folder-open

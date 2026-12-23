@@ -1,0 +1,30 @@
+---
+layout: template
+---
+
+<!-- Fifth Section: Skills -->
+<section id="skills" class="section scrollspy">
+    <h3 class="page-title white-text teal">{{ page.title }}</h3>
+    <div class="container">
+
+    {%- for card in page.items -%}
+    <div class="card">
+        <div class="card-content">
+            <h4 class="brown-text light">
+                {{ card.title }}
+            </h4>
+            <div class="row text-center">
+                {%- for icon in card.icons -%}
+                <div class="col s4 m2">
+                    <img alt="" src="{{ icon.url }}" class="responsive-img" />
+                    {{ icon.name }}
+                </div>
+                {%- endfor -%}
+            </div>
+        </div>
+    </div><!-- card -->
+    {%- endfor -%}
+
+    </div>
+</section>
+
