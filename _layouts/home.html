@@ -1,0 +1,46 @@
+---
+layout: template
+---
+
+
+{%- capture home -%}
+{% assign _profile = site.data.profile %}
+
+<!-- First Section: Heading lines and image -->
+<section id="intro" class="section scrollspy full-height">
+    <div class="overlay"></div>
+    <div class="container">
+        <div class="col-md-9">
+            <div class="content section-padding valign" style="margin-left: 10%; margin-top: 50px;">
+            <div class="caption">
+                <h2>Hi, I'm <span class="teal">{{ _profile.person_name }}.</span></h2>
+                <h5 style="color:#fff">A <span class="typing" style="font-weight: 300; color: {{ site.data.profile.color_secundary }}"></span></h5>
+                <!-- <h5 style="color:#00796b">A <span class="typing" style="font-weight: 300; color:#fff"></span></h5> -->
+                <h5>{{_profile.short_description}}</h5>
+            </div>
+            <div class="social">
+                {%- for media in _profile.social_medias -%}
+                <a href="{{ media.url }}" alt="{{ media.name }}" target="_blank">
+                    <button class="icon-btn {{ media.name | downcase }}">
+                        <i class="fa {{ media.icon }}"></i>
+                    </button>
+                </a>
+                {%- endfor -%}
+            </div>
+            <div class='buttons'>
+                {%- for button in page.buttons -%}
+                    {%- assign remmainder = forloop.index | modulo: 2 -%}
+                    {%- if remmainder == 0 -%}
+                        {%- assign _class = "contactme" -%}
+                    {%- else -%}
+                        {%- assign _class = "readme" -%}
+                    {%- endif -%}
+                <a href="{{ button.url }}" class="{{ _class }}">{{ button.text }}</a>
+                &nbsp;&nbsp;
+                {%- endfor -%}
+            </div>
+            </div>
+        </div>
+    </div>
+</section>
+{%- endcapture -%}

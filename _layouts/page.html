@@ -7,6 +7,6 @@ layout: "template"
         {{page.title}}
     </h3>
     <div class="container flow-text">
-    {{ content }}
+    {{ content | markdownify }}
     </div>
 </section>

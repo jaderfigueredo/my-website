@@ -1,3 +1,20 @@
+---
+# Dont remove these mark: "---"
+---
+
+
+.profile_bg { background: {{ site.data.profile.color }} }
+.profile_bg_secondary { background: {{ site.data.profile.color_secondary }} }
+.profile_color { color: {{ site.data.profile.color }} }
+.profile_color_secondary { color: {{ site.data.profile.color_secondary }} }
+
+.page_unique { padding-top: 0; }
+@media (max-width: 600px) {
+  .page_unique #intro { margin-top: 64px !important; }
+}
+
+html {scroll-behavior: smooth;}
+
 .profile-pic {
   position: relative;
   max-width:130px;
@@ -11,7 +28,7 @@
   /* background-size: cover;  */
   margin: -31px; 
   margin-left:-7px;
-  border: 6px solid rgba(0, 77, 64, 0.4); 
+  border: 6px solid {{ site.data.profile.color }}; 
   border-radius: 50% !important;
 }
 
@@ -85,7 +102,7 @@
   position: relative;
   padding: 11px 35px;
   background: #fff;
-  color: #00796b;
+  color: {{ site.data.profile.color }};
   border: 2px solid #fff;
   font-weight: 600;
   font-size: 15px;
@@ -116,7 +133,7 @@
 }
 
 .contactme:hover{
-  color: #00796b;
+  color: {{ site.data.profile.color }};
   background-color: white;
 }
 /* main body */
@@ -136,11 +153,11 @@ body {
 /* main a -- links */
 
 /* a {
-  color: #009688;
+  color: {{ site.data.profile.color }};
 } */
 
 a {
-  color: #004d40;
+  color: {{ site.data.profile.color }};
 }
 
 /* main blockqoute */
@@ -320,7 +337,7 @@ h3 {
 } */
 
 #intro.section {
-  background: #a7ffeb repeat;
+  background: {{ site.data.profile.color }} repeat;
   position: relative;
 }
 
@@ -473,7 +490,7 @@ a.hoverline {
 } */
 
 a.hoverline:hover {
-  border-bottom: 3px solid #004d40 !important;
+  border-bottom: 3px solid {{ site.data.profile.color }} !important;
 }
 
 #skills .card.large {
@@ -549,7 +566,7 @@ small {
 /* main .teal-text */
 
 .teal-text {
-  color: #008073 !important;
+  color: {{ site.data.profile.color }} !important;
 }
 
 /* .teal-text {
@@ -559,7 +576,7 @@ small {
 /* .teal */
 
 .teal {
-  background-color: #008073 !important;
+  background-color: {{ site.data.profile.color }} !important;
 }
 
 /* .teal {
@@ -602,7 +619,7 @@ small {
     position: absolute;
   }
   nav a.button-collapse, nav a.button-collapse i {
-    color: #009688;
+    color: {{ site.data.profile.color }};
     height: 56px;
     line-height: 56px;
   }

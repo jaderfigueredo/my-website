@@ -17,8 +17,8 @@
   <!-- Materialize - Compiled and minified CSS-->
   <link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/materialize/0.95.3/css/materialize.min.css" />
   <!-- Font Awesome Icon - CSS-->
-  <!-- <link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/font-awesome/4.3.0/css/font-awesome.min.css" /> -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.3.1/css/fontawesome.min.css" integrity="sha384-m8DKa0MtZAZlyNgF18TSkQRYTPDY0sEELpwK2YijfYnVFH8kxiaO6hvopM168nue" crossorigin="anonymous">
+  <link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/font-awesome/4.3.0/css/font-awesome.min.css" />
+  <!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.3.1/css/fontawesome.min.css" integrity="sha384-m8DKa0MtZAZlyNgF18TSkQRYTPDY0sEELpwK2YijfYnVFH8kxiaO6hvopM168nue" crossorigin="anonymous"> -->
   <!-- Custom Styles-->
   <link rel="stylesheet" href="/assets/css/style.css" />
   <title>Jader Duque Figueredo</title>
@@ -140,12 +140,73 @@
         </li></ul>
   </nav>
 
+  <!-- Nav class 2 -->
+  <nav class="hide-on-large only trigger z-depth-1">
+    <a aria-label="Toggle visibility of the mobile navbar" href="#" data-activates="slide-out"
+      class="button-collapse"><i class="mdi-navigation-menu"></i></a>
+    <div class="name-title">
+      <a id="name" aria-label="Navigate to the beginning of the page" href="#" class="teal-text">Varad
+        Bhogayata</a><span class="black-text">Software Developer</span>
+    </div>
+  </nav>
 
+  <!-- Nav class 3 -->
+  <nav class="hide-on-large only">
+    <ul id="slide-out" class="side-nav">
+        <li class="bold">
+          <a href="/"  target="" class="waves-effect waves-dark teal-text">
+            <i class="mdi mdi-action-home small"></i>
+            <span>Home</span>
+          </a>
+        </li>
+        <li class="bold">
+          <a href="/about"  target="" class="waves-effect waves-dark teal-text">
+            <i class="mdi mdi-social-person small"></i>
+            <span>About</span>
+          </a>
+        </li>
+        <li class="bold">
+          <a href="/experience"  target="" class="waves-effect waves-dark teal-text">
+            <i class="mdi mdi-action-trending-up small"></i>
+            <span>Experience</span>
+          </a>
+        </li>
+        <li class="bold">
+          <a href="/projects"  target="" class="waves-effect waves-dark teal-text">
+            <i class="mdi mdi-av-my-library-books small"></i>
+            <span>Projects</span>
+          </a>
+        </li>
+        <li class="bold">
+          <a href="/skills"  target="" class="waves-effect waves-dark teal-text">
+            <i class="mdi mdi-action-assessment small"></i>
+            <span>Skills</span>
+          </a>
+        </li>
+        <li class="bold">
+          <a href="/education"  target="" class="waves-effect waves-dark teal-text">
+            <i class="mdi mdi-social-school small"></i>
+            <span>Education</span>
+          </a>
+        </li>
+        <li class="bold">
+          <a href="/contact"  target="" class="waves-effect waves-dark teal-text">
+            <i class="mdi mdi-content-mail small"></i>
+            <span>Contact</span>
+          </a>
+        </li>
+        <li class="bold">
+          <a href="https://busca-cv-lattes.cnpq.br/curriculo/5323391336547899"  target="_blank" class="waves-effect waves-dark teal-text">
+            <i class="mdi mdi-action-description small"></i>
+            <span>Resume</span>
+          </a>
+        </li></ul>
+  </nav>
 
   
 
   <!-- Main Content-->
-  <main>
+  <main class="page_unique">
     <!-- Third Section: Experience -->
 <section id="experience" class="section scrollspy">
     <h3 class="page-title white-text teal">
@@ -269,11 +330,14 @@
 </section>
   </main>
 
+---
+---
+
 <!-- typed.js -->
   <script src="assets/vendor/typed.js/typed.min.js"></script>
   <script type="text/javascript">
     var typed = new Typed('.typing',{
-      strings: ["Pythonist", "Developer", "Fast Learner"],
+      strings: ["Professor", "Developer", "Biker"],
       loop: true,
       typeSpeed: 80,
       backSpeed: 40

@@ -1,0 +1,58 @@
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PGZH8HT"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe>
+  </noscript>
+  
+  <!-- Navigation Menu-->
+  <!-- Nav class 1 -->
+  <nav class="hide-on-small-only">
+    <ul class="side-nav fixed section table-of-contents">
+
+      {% assign _profile = site.data.profile %}
+      <li class="logo">
+        <a id="logo-container" aria-label="{{ _profile.label }}" href="{{ _profile.href }}"
+          class="brand-logo grey-blue-text">
+          <img src="{{ _profile.img-src }}" class="circle img-responsive profile-pic" alt="{{ _profile.alt }}">
+        </a>
+      </li>
+
+      {%- for item in site.data.menu-one-page.items %}
+        <li class="bold">
+          <a href="{{ item.link | relative_url }}"  target="{{ item.target }}" class="waves-effect waves-dark teal-text">
+            <i class="mdi {{ item.icon }} small"></i>
+            <span>{{ item.text | escape }}</span>
+          </a>
+        </li>
+      {%- endfor -%}
+
+    </ul>
+  </nav>
+
+  <!-- Nav class 2 -->
+  <nav class="hide-on-large only trigger z-depth-1">
+    <a aria-label="Toggle visibility of the mobile navbar" href="#" data-activates="slide-out"
+      class="button-collapse"><i class="mdi-navigation-menu"></i></a>
+    <div class="name-title">
+      <a id="name" aria-label="Navigate to the beginning of the page" href="#" class="teal-text">Varad
+        Bhogayata</a><span class="black-text">Software Developer</span>
+    </div>
+  </nav>
+
+  <!-- Nav class 3 -->
+  <nav class="hide-on-large only">
+    <ul id="slide-out" class="side-nav">
+      
+      {%- for item in site.data.menu-one-page.items %}
+        <li class="bold">
+          <a href="{{ item.link | relative_url }}"  target="{{ item.target }}" class="waves-effect waves-dark teal-text">
+            <i class="mdi {{ item.icon }} small"></i>
+            <span>{{ item.text | escape }}</span>
+          </a>
+        </li>
+      {%- endfor -%}
+      
+    </ul>
+  </nav>
+
+  

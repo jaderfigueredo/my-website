@@ -1,0 +1,41 @@
+---
+title: Menu
+items:
+    # Icons collection: https://html.nkdev.info/_con/css-icons.html
+    #                   https://planejamento.monitora.to.gov.br/materialize/css-icons.html
+    -   text: Home
+        link: "/#intro"
+        icon: mdi-action-home
+
+    -   text: About
+        link: "/#about"
+        icon: mdi-social-person
+
+    -   text: Experience
+        link: "/#experiences"
+        icon: mdi-action-trending-up
+
+    -   text: Projects
+        link: "/#projects"
+        icon: mdi-av-my-library-books
+
+    -   text: Skills
+        link: "/#skills"
+        icon: mdi-action-assessment
+
+    -   text: Education
+        link: "/#education"
+        icon: mdi-social-school
+
+    -   text: Contact
+        link: "/#contact"
+        icon: mdi-content-mail
+
+    -   text: Resume
+        link: https://busca-cv-lattes.cnpq.br/curriculo/5323391336547899
+        target: "_blank"
+        icon: mdi-action-description
+
+---
+
+# default icon: mdi-file-folder-open

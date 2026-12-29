@@ -29,6 +29,30 @@
     </ul>
   </nav>
 
+  <!-- Nav class 2 -->
+  <nav class="hide-on-large only trigger z-depth-1">
+    <a aria-label="Toggle visibility of the mobile navbar" href="#" data-activates="slide-out"
+      class="button-collapse"><i class="mdi-navigation-menu"></i></a>
+    <div class="name-title">
+      <a id="name" aria-label="Navigate to the beginning of the page" href="#" class="teal-text">Varad
+        Bhogayata</a><span class="black-text">Software Developer</span>
+    </div>
+  </nav>
 
+  <!-- Nav class 3 -->
+  <nav class="hide-on-large only">
+    <ul id="slide-out" class="side-nav">
+      
+      {%- for item in site.data.menu.items %}
+        <li class="bold">
+          <a href="{{ item.link | relative_url }}"  target="{{ item.target }}" class="waves-effect waves-dark teal-text">
+            <i class="mdi {{ item.icon }} small"></i>
+            <span>{{ item.text | escape }}</span>
+          </a>
+        </li>
+      {%- endfor -%}
+      
+    </ul>
+  </nav>
 
   

@@ -1,0 +1,403 @@
+<!-- <!DOCTYPE html> -->
+<html lang="{{ page.lang | default: site.lang | default: 'en' }}">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width initial-scale=1" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-PGZH8HT');</script>
+  <!-- End Google Tag Manager -->
+
+  <!-- Materialize - Compiled and minified CSS-->
+  <link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/materialize/0.95.3/css/materialize.min.css" />
+  <!-- Font Awesome Icon - CSS-->
+  <link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/font-awesome/4.3.0/css/font-awesome.min.css" />
+  <!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.3.1/css/fontawesome.min.css" integrity="sha384-m8DKa0MtZAZlyNgF18TSkQRYTPDY0sEELpwK2YijfYnVFH8kxiaO6hvopM168nue" crossorigin="anonymous"> -->
+  <!-- Custom Styles-->
+  <link rel="stylesheet" href="/assets/css/style.css" />
+  <title>{{ site.title }}</title>
+
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=UA-126939217-2"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+
+    gtag('config', 'UA-126939217-2');
+  </script>
+
+  <!-- Open Graph-->
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="{{site.title}}" />
+  <meta property="og:description" content="Software Developer" />
+  <meta property="og:url" content="https://varadbhogayata.github.io/" />
+  <meta property="og:site_name" content="Varad Bhogayata | Software Developer" />
+  <meta property="article:publisher" content="https://varadbhogayata.github.io/" />
+  <meta property="og:image" content="https://varadbhogayata.github.io/examples/preview.JPG" />
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:site" content="@varad_bhogayata" />
+  <meta name="twitter:title" content="Coder | Technofreak | Explorer | Minimalist | Humane" />
+  <meta name="twitter:description" content="Software Developer" />
+  <meta name="twitter:url" content="https://twitter.com/varad_bhogayata" />
+  <meta name="author" content="Varad Bhogayata" />
+  <meta name="description" content="Software Developer with a passion for backend development and artificial intelligence." />
+  <link rel="apple-touch-icon" sizes="57x57" href="/assets/img/favicon/apple-icon-57x57.png" />
+  <link rel="apple-touch-icon" sizes="60x60" href="/assets/img/favicon/apple-icon-60x60.png" />
+  <link rel="apple-touch-icon" sizes="72x72" href="/assets/img/favicon/apple-icon-72x72.png" />
+  <link rel="apple-touch-icon" sizes="76x76" href="/assets/img/favicon/apple-icon-76x76.png" />
+  <link rel="apple-touch-icon" sizes="114x114" href="/assets/img/favicon/apple-icon-114x114.png" />
+  <link rel="apple-touch-icon" sizes="120x120" href="/assets/img/favicon/apple-icon-120x120.png" />
+  <link rel="apple-touch-icon" sizes="144x144" href="/assets/img/favicon/apple-icon-144x144.png" />
+  <link rel="apple-touch-icon" sizes="152x152" href="/assets/img/favicon/apple-icon-152x152.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/img/favicon/apple-icon-180x180.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon/android-icon-192x192.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="96x96" href="/assets/img/favicon/favicon-96x96.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon/favicon-16x16.png" />
+  <link rel="manifest" href="/assets/img/favicon/manifest.json" />
+  <meta name="msapplication-TileColor" content="#ffffff" />
+  <meta name="msapplication-TileImage" content="/assets/img/favicon/ms-icon-144x144.png" />
+  <meta name="theme-color" content="#ffffff" />
+  <meta name="robots" content="index, follow" />
+  <!-- Google Site Verification for indexing -->
+  <meta name="google-site-verification" content="_qxK8tePiU2fhnwlwnJ7pkDFnj1k2EiKq_cYGy1Cb84" />
+</head>
+
+{% include header-nav-one-page.html %}
+
+  <!-- Main Content-->
+  <main class="page_unique">
+    
+  <!-- ----------------------------------------------------  -->
+
+
+  {% assign _profile = site.data.profile %}
+  <!-- First Section: Heading lines and image -->
+  <section id="{{page.sec1.permalink}}" class="section scrollspy full-height">
+      <div class="overlay"></div>
+      <div class="container">
+          <div class="col-md-9">
+              <div class="content section-padding valign" style="margin-left: 10%; margin-top: 50px;">
+              <div class="caption">
+                  <h2>Hi, I'm <span class="teal">{{ _profile.person_name }}.</span></h2>
+                  <h5 style="color:#fff">A <span class="typing" style="font-weight: 300; color: {{ site.data.profile.color_secundary }}"></span></h5>
+                  <!-- <h5 style="color:#00796b">A <span class="typing" style="font-weight: 300; color:#fff"></span></h5> -->
+                  <h5>{{_profile.short_description}}</h5>
+              </div>
+              <div class="social">
+                  {%- for media in _profile.social_medias -%}
+                  <a href="{{ media.url }}" alt="{{ media.name }}" target="{{media.target}}">
+                      <button class="icon-btn {{ media.name | downcase }}">
+                          <i class="fa {{ media.icon }}"></i>
+                      </button>
+                  </a>
+                  {%- endfor -%}
+              </div>
+              <div class='buttons'>
+                  {%- for button in page.sec1.buttons -%}
+                      {%- assign remmainder = forloop.index | modulo: 2 -%}
+                      {%- if remmainder == 0 -%}
+                          {%- assign _class = "contactme" -%}
+                      {%- else -%}
+                          {%- assign _class = "readme" -%}
+                      {%- endif -%}
+                  <a href="{{ button.url }}" class="{{ _class }}">{{ button.text }}</a>
+                  &nbsp;&nbsp;
+                  {%- endfor -%}
+              </div>
+              </div>
+          </div>
+      </div>
+  </section>
+
+  <!-- ----------------------------------------------------  -->
+
+  <!-- Second Section: About -->
+  <section id="{{page.sec2.permalink}}" class="section scrollspy">
+      <h3 class="page-title white-text teal">
+          {{page.sec2.title}}
+      </h3>
+      <div class="container flow-text">
+      {{ page.sec2.content | markdownify }}
+      </div>
+  </section>
+
+
+  <!-- ----------------------------------------------------  -->
+
+  
+  <!-- Third Section: Experience -->
+  <section id="{{page.sec3.permalink}}" class="section scrollspy">
+      <h3 class="page-title white-text teal">
+          {{ page.sec3.title }}
+      </h3>
+      <div class="container">
+          {% assign content_columns = page.content_columns | default: 1 %}
+          {% assign content_col_width = 12 | divided_by: content_columns %}
+          
+          {%- for item in page.sec3.items -%}
+          {%- assign remmainder = forloop.index | modulo: content_columns -%}
+          {%- if content_columns > 1 and remmainder == 1 -%}
+          <div class="row">
+          {%- endif -%}
+              <div class="col s12 m{{ content_col_width }} l{{ content_col_width }}">
+                  <div class="card">
+                      <div class="card-content">
+                          <div class="row">
+                              {%- if content_columns > 1 -%}
+                              <div class="col s12 m4">
+                              {%- else -%}
+                              <div class="col s12 m2">
+                              {%- endif -%}
+                                  <a href="{{ item.url | escape }}" target="_blank">
+                                      <img alt="{{ item.title | escape }}"
+                                      src="{{ item.logo }}" class="responsive-img center-block" />
+                                  </a>
+                              </div><!-- col -->
+                              <!-- <div class="col s12 m10"> -->
+                              {%- if content_columns > 1 -%}
+                              <div class="col s12 m12">
+                              {%- else -%}
+                              <div class="col s10 m10">
+                              {%- endif -%}
+                                  <p>
+                                      <span class="card-title">
+                                          <a href="{{ item.url}}" target="_blank"
+                                          class="teal-text hoverline">        
+                                              {{item.title}}
+                                          </a>
+                                      </span>
+                                  </p>
+                              </div><!-- col -->
+                              
+                              {%- if content_columns > 1 -%}
+                                  <div class="brown-text col s12 m12">
+                              {%- else -%}
+                                  <div class="role brown-text text-darken-2">
+                              {%- endif -%}
+
+                                  {{ item.label }}
+
+                              </div>
+                              
+                          </div><!-- row -->
+                          <div>
+                              {{ item.content | markdownify }}
+                          </div>
+                      </div><!-- col content -->
+                      <div class="card-action">
+                          <span>
+                              {{ item.period }} | {{ item.location }}
+                          </span>
+                      </div><!-- card-action -->
+                  </div><!-- card -->
+              </div><!-- col -->
+          
+          {%- if content_columns >= 2 and remmainder == 0 -%}
+          </div><!-- row -->
+          {%- endif -%}
+          
+          {%- endfor -%}
+      </div><!-- container -->
+  </section>
+
+  <!-- ----------------------------------------------------  -->
+
+  <!-- Fourth Section: Projects -->
+  <section id="{{ page.sec4.permalink }}" class="section scrollspy">
+    <h3 class="page-title white-text teal">{{page.sec4.title}}</h3>
+    <div class="container">
+        
+        {%- assign content_columns = page.sec4.content_columns | default: 1 -%}
+        {%- assign content_col_width = 12 | divided_by: content_columns -%}
+        
+        {%- for item in page.sec4.items -%}
+        {%- assign remmainder = forloop.index | modulo: content_columns -%}
+        {%- if content_columns > 1 and remmainder == 1 -%}
+        <div class="row">
+        {%- endif -%}
+            <div class="col s12 m6 l4">
+            <div class="card medium">
+              <div class="card-image waves-effect waves-block waves-light">
+                <img alt="music streaming app" src="{{ item.image_url }}" style="height: 100%; width: 100%" class="activator" />
+              </div>
+              <div class="card-content">
+                <span class="card-title activator teal-text hoverline">{{ item.title }}<i
+                    class="mdi-navigation-more-vert right"></i></span>
+                <p>
+                  {{ item.short_description }}
+                </p>
+              </div>
+              <div class="card-reveal">
+                <span class="card-title grey-text">
+                    <small>Accomplishments</small><i
+                    class="mdi-navigation-close right"></i></span>
+                
+                    {{ item.content | markdownify }}
+                
+                <div class="card-action">
+                  <a aria-label="Visit " href="{{ item.preview_url }}" target="_blank" data-position="top"
+                    data-tooltip="View Online"
+                    class="btn-floating btn-large waves-effect waves-light blue-grey tooltipped"><i
+                      class="fa fa-external-link"></i></a>
+                  <a aria-label="Visit the GitHub repo for  project" href="{{ item.sources_url }}"
+                    target="_blank" data-position="top" data-tooltip="View Source"
+                    class="btn-floating btn-large waves-effect waves-light blue-grey tooltipped"><i
+                      class="fa fa-github"></i></a>
+                </div>
+              </div><!-- card action -->
+            </div><!-- card medium -->
+          </div>  <!-- col -->  
+
+        {%- if content_columns >= 3 and remmainder == 0 -%}
+        </div><!-- row -->
+        {%- endif -%}
+        
+        {%- endfor -%}
+    </div><!-- container -->
+  </section>
+
+
+  <!-- ---------------------------------------------------------- -->
+
+  <!-- Fifth Section: Skills -->
+  <section id="{{ page.sec5.permalink }}" class="section scrollspy">
+      <h3 class="page-title white-text teal">{{ page.sec5.title }}</h3>
+      <div class="container">
+
+      {%- for card in page.sec5.items -%}
+      <div class="card">
+          <div class="card-content">
+              <h4 class="profile_color light">
+                  {{ card.title }}
+              </h4>
+              <div class="row text-center">
+                  {%- for icon in card.icons -%}
+                  <div class="col s4 m2">
+                      <img alt="" src="{{ icon.url }}" class="responsive-img" />
+                      {{ icon.name }}
+                  </div>
+                  {%- endfor -%}
+              </div>
+          </div>
+      </div><!-- card -->
+      {%- endfor -%}
+
+      </div>
+  </section>
+
+
+  <!-- ---------------------------------------------------------- -->
+
+
+  <!-- Third Section: Experience -->
+  <section id="{{ page.sec6.permalink }}" class="section scrollspy">
+      <h3 class="page-title white-text teal">
+          {{ page.sec6.title }}
+      </h3>
+      <div class="container">
+          {% assign content_columns = page.content_columns | default: 1 %}
+          {% assign content_col_width = 12 | divided_by: content_columns %}
+          
+          {%- for item in page.sec6.items -%}
+          {%- assign remmainder = forloop.index | modulo: content_columns -%}
+          {%- if content_columns > 1 and remmainder == 1 -%}
+          <div class="row">
+          {%- endif -%}
+              <div class="col s12 m{{ content_col_width }} l{{ content_col_width }}">
+                  <div class="card">
+                      <div class="card-content">
+                          <div class="row">
+                              {%- if content_columns > 1 -%}
+                              <div class="col s12 m4">
+                              {%- else -%}
+                              <div class="col s12 m2">
+                              {%- endif -%}
+                                  <a href="{{ item.url | escape }}" target="_blank">
+                                      <img alt="{{ item.title | escape }}"
+                                      src="{{ item.logo }}" class="responsive-img center-block" />
+                                  </a>
+                              </div><!-- col -->
+                              <!-- <div class="col s12 m10"> -->
+                              {%- if content_columns > 1 -%}
+                              <div class="col s12 m12">
+                              {%- else -%}
+                              <div class="col s10 m10">
+                              {%- endif -%}
+                                  <p>
+                                      <span class="card-title">
+                                          <a href="{{ item.url}}" target="_blank"
+                                          class="teal-text hoverline">        
+                                              {{item.title}}
+                                          </a>
+                                      </span>
+                                  </p>
+                              </div><!-- col -->
+                              
+                              {%- if content_columns > 1 -%}
+                                  <div class="brown-text col s12 m12">
+                              {%- else -%}
+                                  <div class="role brown-text text-darken-2">
+                              {%- endif -%}
+
+                                  {{ item.label }}
+
+                              </div>
+                              
+                          </div><!-- row -->
+                          <div>
+                              {{ item.content | markdownify }}
+                          </div>
+                      </div><!-- col content -->
+                      <div class="card-action">
+                          <span>
+                              {{ item.period }} | {{ item.location }}
+                          </span>
+                      </div><!-- card-action -->
+                  </div><!-- card -->
+              </div><!-- col -->
+          
+          {%- if content_columns >= 2 and remmainder == 0 -%}
+          </div><!-- row -->
+          {%- endif -%}
+          
+          {%- endfor -%}
+      </div><!-- container -->
+  </section>
+
+
+  <!-- ------------------------------------------------------- -->
+
+  <!-- Eight Section: Contact -->
+  <section id="contact" class="section scrollspy full-height">
+      <h3 class="page-title white-text teal">{{ page.sec7.title }}</h3>
+      <div class="container">
+
+          {%- for item in page.sec7.items -%}
+          <p>
+              <a aria-label="{{ item.alt }}" href="{{ item.link }}" target="_blank" data-position="top" data-tooltip="{{ item.alt }}"
+              class="btn-floating btn-large waves-effect waves-light profile_bg tooltipped">
+                  <i class="fa {{ item.icon }}"></i>
+              <a  href="{{ item.link }}" class="hoverline" aria-label="{{ item.alt }}">{{ item.text }}</a></a>
+          </p>
+          {%- endfor -%}
+      
+      </div>
+  </section>
+
+
+  </main>
+
+{% include footer.html %}
+
+
+</html>
