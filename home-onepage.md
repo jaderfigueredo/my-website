@@ -9,6 +9,26 @@ permalink: /
 # --- HOME ---------------------
 
 sec1:
+  person_name: Jader Duque Figueredo
+  short_description: >-
+      Professor in progress | Master in Computer | Artificial Intelligence | Machine Learning | Data Engineer and Analyst | Programming
+  roles: '["Professor in Progress", "Researcher", "Phd Candidate"]'
+
+  social_medias:
+    - name: Linkedin
+      url: http://linkedin.com/in/jaderfigueredo
+      icon: "fa-linkedin"
+      target: _blank
+      color_icon: "#006ecf"
+      color_bg: "#fff"
+
+    - name: Github
+      url: https://github.com/jaderfigueredo/
+      icon: "fa-github"
+      target: _blank
+      color_icon: "#333"
+      color_bg: "#fff"
+      
   title: Introduction
   permalink: "intro"
   buttons:
@@ -27,7 +47,7 @@ sec1:
 sec2:
   title: About
   permalink: "about"
-  content: |
+  content: |  
     I am a Computer Science Grad Student at Arizona State University. I enjoy problem-solving and coding. Always strive to bring 100\% to the work I do. I have worked on technologies like Python, Django, Flask, MySQL, PostgreSQL, MongoDB, HTML5, CSS, Java, C++ during my bachelor's. I have 19 months of professional work experience which helped me strengthen my experience in Python, Flask, and Django. I am passionate about developing complex applications that solve real-world problems impacting millions of users.
 
     - **Languages:** Python, Java, JavaScript, C, C++, HTML/CSS, Bash
@@ -42,8 +62,9 @@ sec2:
 
 # --- Section 3 --------------------
 sec3:
-  title: Experiences
-  permalink: "experiences"
+  title: Experience
+  permalink: "experience"
+  content_columns: 1
   items:
   -   title: Zhiffy
       logo: /assets/img/exp-zhiffy-logo-1.webp

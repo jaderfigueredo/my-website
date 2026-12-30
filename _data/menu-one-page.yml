@@ -12,7 +12,7 @@ items:
         icon: mdi-social-person
 
     -   text: Experience
-        link: "/#experiences"
+        link: "/#experience"
         icon: mdi-action-trending-up
 
     -   text: Projects

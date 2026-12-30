@@ -24,7 +24,7 @@
   <title>{{ site.title }}</title>
 
   <!-- Global site tag (gtag.js) - Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=UA-126939217-2"></script>
+  <script async src="{{global_site_tag}}"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag() { dataLayer.push(arguments); }
@@ -38,38 +38,21 @@
   <meta property="og:type" content="website" />
   <meta property="og:title" content="{{site.title}}" />
   <meta property="og:description" content="Software Developer" />
-  <meta property="og:url" content="https://varadbhogayata.github.io/" />
-  <meta property="og:site_name" content="Varad Bhogayata | Software Developer" />
-  <meta property="article:publisher" content="https://varadbhogayata.github.io/" />
-  <meta property="og:image" content="https://varadbhogayata.github.io/examples/preview.JPG" />
+  <meta property="og:url" content="{{ site.domain }}" />
+  <meta property="og:site_name" content="{{site.site_title}}" />
+  <meta property="article:publisher" content="{{website_publisher}}" />
+  <meta property="og:image" content="{{site_preview}}" />
   <!-- Twitter -->
-  <meta name="twitter:card" content="summary" />
-  <meta name="twitter:site" content="@varad_bhogayata" />
-  <meta name="twitter:title" content="Coder | Technofreak | Explorer | Minimalist | Humane" />
-  <meta name="twitter:description" content="Software Developer" />
-  <meta name="twitter:url" content="https://twitter.com/varad_bhogayata" />
-  <meta name="author" content="Varad Bhogayata" />
-  <meta name="description" content="Software Developer with a passion for backend development and artificial intelligence." />
-  <link rel="apple-touch-icon" sizes="57x57" href="/assets/img/favicon/apple-icon-57x57.png" />
-  <link rel="apple-touch-icon" sizes="60x60" href="/assets/img/favicon/apple-icon-60x60.png" />
-  <link rel="apple-touch-icon" sizes="72x72" href="/assets/img/favicon/apple-icon-72x72.png" />
-  <link rel="apple-touch-icon" sizes="76x76" href="/assets/img/favicon/apple-icon-76x76.png" />
-  <link rel="apple-touch-icon" sizes="114x114" href="/assets/img/favicon/apple-icon-114x114.png" />
-  <link rel="apple-touch-icon" sizes="120x120" href="/assets/img/favicon/apple-icon-120x120.png" />
-  <link rel="apple-touch-icon" sizes="144x144" href="/assets/img/favicon/apple-icon-144x144.png" />
-  <link rel="apple-touch-icon" sizes="152x152" href="/assets/img/favicon/apple-icon-152x152.png" />
-  <link rel="apple-touch-icon" sizes="180x180" href="/assets/img/favicon/apple-icon-180x180.png" />
-  <link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon/android-icon-192x192.png" />
-  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon/favicon-32x32.png" />
-  <link rel="icon" type="image/png" sizes="96x96" href="/assets/img/favicon/favicon-96x96.png" />
-  <link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon/favicon-16x16.png" />
+
+  <meta name="author" content="{{site.author}}" />
+  <meta name="description" content="{{site.description | markdownify}}" />
   <link rel="manifest" href="/assets/img/favicon/manifest.json" />
   <meta name="msapplication-TileColor" content="#ffffff" />
   <meta name="msapplication-TileImage" content="/assets/img/favicon/ms-icon-144x144.png" />
   <meta name="theme-color" content="#ffffff" />
   <meta name="robots" content="index, follow" />
   <!-- Google Site Verification for indexing -->
-  <meta name="google-site-verification" content="_qxK8tePiU2fhnwlwnJ7pkDFnj1k2EiKq_cYGy1Cb84" />
+  <meta name="google-site-verification" content="{{google_site_verification}}" />
 </head>
 
 {% include header-nav-one-page.html %}
@@ -88,16 +71,16 @@
           <div class="col-md-9">
               <div class="content section-padding valign" style="margin-left: 10%; margin-top: 50px;">
               <div class="caption">
-                  <h2>Hi, I'm <span class="teal">{{ _profile.person_name }}.</span></h2>
+                  <h2>Hi, I'm <span class="teal">{{ page.sec1.person_name }}.</span></h2>
                   <h5 style="color:#fff">A <span class="typing" style="font-weight: 300; color: {{ site.data.profile.color_secundary }}"></span></h5>
                   <!-- <h5 style="color:#00796b">A <span class="typing" style="font-weight: 300; color:#fff"></span></h5> -->
-                  <h5>{{_profile.short_description}}</h5>
+                  <h5>{{page.sec1.short_description}}</h5>
               </div>
               <div class="social">
-                  {%- for media in _profile.social_medias -%}
+                  {%- for media in page.sec1.social_medias -%}
                   <a href="{{ media.url }}" alt="{{ media.name }}" target="{{media.target}}">
-                      <button class="icon-btn {{ media.name | downcase }}">
-                          <i class="fa {{ media.icon }}"></i>
+                      <button class="icon-btn {{ media.name | downcase }}" style="background: {{media.color_bg}};">
+                          <i class="fa {{ media.icon }}" style="color: {{media.color_icon}};"></i>
                       </button>
                   </a>
                   {%- endfor -%}
@@ -141,7 +124,7 @@
           {{ page.sec3.title }}
       </h3>
       <div class="container">
-          {% assign content_columns = page.content_columns | default: 1 %}
+          {% assign content_columns = page.sec3.content_columns | default: 1 %}
           {% assign content_col_width = 12 | divided_by: content_columns %}
           
           {%- for item in page.sec3.items -%}

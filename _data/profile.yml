@@ -2,24 +2,11 @@
 label: "Navigate to the beginning of the page"
 href: /
 icon: mdi-action-home
-img-src: "/assets/img/passport-new.jpg"
+img-src: "/assets/img/jader-profile.png"
 alt: avatar
 color: "#016ab0"
-color_secundary: "#4a9acf" 
+color_secondary: "#4a9acf" 
 
-person_name: Jader Duque Figueredo
-short_description: |
-    Self-driven, quick starter, passionate programmer with a curious mind who enjoys solving a complex and challenging real-world problems.
-roles: "[\"Professor\", \"Developer\", \"Biker\"]"
-
-social_medias:
-  - name: Linkedin
-    url: http://linkedin.com/in/jaderfigueredo
-    icon: "fa-linkedin"
-
-  - name: Github
-    url: https://github.com/varadbhogayata/
-    icon: "fa-github"
 ---
 
 # default icon: mdi-file-folder-open

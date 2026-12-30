@@ -19,18 +19,26 @@
 # in the templates via {{ site.myvariable }}.
 
 title: Jader Duque Figueredo
-email: your-email@example.com
+email: jader.figueredo@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
-  Write an awesome description for your new site here. You can edit this
-  line in _config.yml. It will appear in your document head meta (for
-  Google search results) and in your feed.xml site description.
-baseurl: "" # the subpath of your site, e.g. /blog
-url: "" # the base hostname & protocol for your site, e.g. http://example.com
-twitter_username: jekyllrb
-github_username:  jekyll
+  Professor in progress | Master in Computer | Artificial Intelligence | Machine Learning | Data Engineer and Analyst | Programming
+baseurl: "/" # the subpath of your site, e.g. /blog
+#url: "https://jduque.com.br" # the base hostname & protocol for your site, e.g. http://example.com
 
 #Settings
-lang: pt-br
+lang: en-US
+locale: pt_BR
+domain: jduque.com.br
+site_title: "Jader Duque Figueredo | Website "
+author: "Jader Duque Figueredo"
+website_publisher: http://jaderfigueredo.github.io/
+site_preview: http://jaderfigueredo.github.io/examples/preview.jpg
+
+#google_site_verification: "_qxK8tePiU2fhnwlwnJ7pkDFnj1k2EiKq_cYGy1Cb84"
+google_site_verification: ""
+#global_site_tag: "https://www.googletagmanager.com/gtag/js?id=UA-126939217-2"
+global_site_tag: ""
+
 icon_menu: mdi-file-folder-open
 
 # Build settings
